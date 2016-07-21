@@ -5,6 +5,12 @@ gsutil -m cp -r /abc/def gs://somebucket/
 
 意思是把/abc/def/目錄copy到gs://somebucket下
 
+-m大量資料時，斷掉可以接著使用
+
+-r包含目錄
+
+/abc=*/def=*/可以讀到所有檔案
+
 ## 由終端機連線到GCP主機(要有外部IP)
 ssh -i ~/.ssh/my-ssh-key user01 or root@外部IP
 
