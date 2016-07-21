@@ -15,3 +15,6 @@ gsutil -m cp -r /abc/def gs://somebucket/
 ssh -i ~/.ssh/my-ssh-key user01 or root@外部IP
 
 連線進去之後再輸入密碼即可
+
+#Hadoop：
+[ Cluster web interfaces](https://cloud.google.com/dataproc/concepts/cluster-web-interfaces)
