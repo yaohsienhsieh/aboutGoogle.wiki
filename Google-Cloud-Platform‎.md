@@ -1,5 +1,8 @@
 # GCP指令：
+
 ## 將檔案移到bucket
+
+[cp指令](https://cloud.google.com/storage/docs/gsutil/commands/cp)
 
 gsutil -m cp -r /abc/def gs://somebucket/
 
