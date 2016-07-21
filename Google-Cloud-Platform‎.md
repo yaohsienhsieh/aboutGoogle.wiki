@@ -1,5 +1,11 @@
-### GCP指令：
+# GCP指令：
+## 將檔案移到bucket
+
 gsutil -m cp -r /abc/def gs://somebucket/
 
 意思是把/abc/def/目錄copy到gs://somebucket下
 
+## 由終端機連線到GCP主機(要有外部IP)
+ssh -i ~/.ssh/my-ssh-key user01 or root@外部IP
+
+連線進去之後再輸入密碼即可
