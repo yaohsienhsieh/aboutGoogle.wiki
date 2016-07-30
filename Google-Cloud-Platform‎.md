@@ -14,6 +14,9 @@ gsutil -m cp -r /abc/def gs://somebucket/
 
 /abc=＊/def=＊/可以讀到所有檔案
 
+## gustil cat 
+[gsutil cat](https://cloud.google.com/storage/docs/gsutil/commands/cat)
+
 ## 由終端機連線到GCP主機(要有外部IP)
 ssh -i ~/.ssh/my-ssh-key user01 or root@外部IP
 
